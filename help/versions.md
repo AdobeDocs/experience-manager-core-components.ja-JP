@@ -33,9 +33,9 @@ topic_v2:
     internal-label: Implementation
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 16bb25a40209343edaeddb9948a58d921d3defe3
+source-git-commit: a002a5c6926cd8583dff84195f406c8f53d65a7f
 workflow-type: tm+mt
-source-wordcount: '4354'
+source-wordcount: '4390'
 ht-degree: 93%
 ---
 # コアコンポーネントのバージョン {#core-components-versions}
@@ -54,13 +54,14 @@ ht-degree: 93%
 
 | リリース | 説明 | AEM 6.4 | AEM 6.5 | AEM 6.5 LTS | AEM as a Cloud Service | Java | リリース日 |
 |---|---|---|---|---|---|---|---|
-| [2.33.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.33.0) | このリリースでは、コンテンツフラグメント関連のコンポーネントに関する多くの改善点に対応し、[&#x200B; コンテンツAI 検索コンポーネント &#x200B;](/help/components/ai-search.md)のバージョン 2が導入されています。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年10月5日（PT） |
-| [2.32.8](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.8) | このリリースでは、AMS上の[&#x200B; コンテンツAI 検索コンポーネント &#x200B;](/help/components/ai-search.md)が有効になります。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年9月8日（PT） |
+| [2.34.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.34.0) | このリリースでは、多数の内部の改善と更新に対応しています | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年11月30日（PT） |
+| [2.33.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.33.0) | このリリースでは、コンテンツフラグメント関連のコンポーネントに関する多くの改善点に対応し、[ コンテンツAI 検索コンポーネント ](/help/components/ai-search.md)のバージョン 2が導入されています。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年10月5日（PT） |
+| [2.32.8](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.8) | このリリースでは、AMS上の[ コンテンツAI 検索コンポーネント ](/help/components/ai-search.md)が有効になります。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年9月8日（PT） |
 | [2.32.6](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.6) | このリリースでは、バグ修正に対応しています。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年8月10日（PT） |
 | [2.32.4](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.4) | このリリースでは、バグ修正に対応しています。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年7月15日（PT） |
 | [2.32.2](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.2) | このリリースでは、以前のバージョンの検索clientlibsのバグを修正しました。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年7月15日（PT） |
-| [2.32.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.0) | このリリースでは、[&#x200B; コンテンツAI 検索コンポーネント、](/help/components/ai-search.md) オプションのAI 検索切り替えを備えた[&#x200B; クイック検索コンポーネント &#x200B;](/help/components/quick-search.md)の新しいバージョンが導入され、ローカライズのバグなどに対処しています。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年7月14日（PT） |
-| [2.32.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.0) | このリリースでは、オプションのAI 検索切り替え機能を備えた[&#x200B; クイック検索コンポーネント &#x200B;](/help/components/quick-search.md)の新しいバージョンが導入され、ローカライズのバグなどに対処しました。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年7月14日（PT） |
+| [2.32.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.0) | このリリースでは、[ コンテンツAI 検索コンポーネント、](/help/components/ai-search.md) オプションのAI 検索切り替えを備えた[ クイック検索コンポーネント ](/help/components/quick-search.md)の新しいバージョンが導入され、ローカライズのバグなどに対処しています。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年7月14日（PT） |
+| [2.32.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.0) | このリリースでは、オプションのAI 検索切り替え機能を備えた[ クイック検索コンポーネント ](/help/components/quick-search.md)の新しいバージョンが導入され、ローカライズのバグなどに対処しました。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年7月14日（PT） |
 | [2.31.2](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.31.2) | このリリースでは、特定の情報が適切に保持されなかったバグを修正します。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年6月22日（PT） |
 | [2.31.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.31.0) | このリリースでは、ページコンポーネントのJSON-LD データのサポートが導入され、多数のバグ修正に加えて、他のいくつかのコンポーネントのパフォーマンスが向上しました。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年5月19日（PT） |
 | [2.30.4](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.30.4) | このリリースでは、パス検証の問題を修正しました。 | - | 6.5.21.0+ | 6.5 LTS GA | 継続的 | 8, 11, 17, 21 | 2026年1月30日 |
